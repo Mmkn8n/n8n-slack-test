@@ -1,0 +1,48 @@
+{
+  "name": "My workflow 2",
+  "nodes": [
+    {
+      "parameters": {
+        "trigger": [
+          "message"
+        ],
+        "channelId": {
+          "__rl": true,
+          "value": "C0A58G5KFAB",
+          "mode": "list",
+          "cachedResultName": "all-n8nmmk"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.slackTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "676a9a4e-26f4-41b5-8c00-217dc968b7a0",
+      "name": "Slack Trigger",
+      "webhookId": "6ad133d5-b175-49b5-8d90-a5817fa23197",
+      "credentials": {
+        "slackApi": {
+          "id": "jG3mWXM84xjG3EFE",
+          "name": "Slack account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "5831dab7-c52c-40a9-b38a-283b4f5f79f0",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "c57b6bb3b2ba1aaf1437ae73978819609f566237958f9dbda3ff5b78ab2ce2f0"
+  },
+  "id": "Q4dZec4MGoh96FXQ",
+  "tags": []
+}
